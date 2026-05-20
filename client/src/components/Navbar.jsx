@@ -89,7 +89,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="tel:+919906184777"
+            href="tel:+919018494777"
             className="mt-3 inline-flex justify-center clip-chevron bg-gold text-navy font-condensed font-bold text-sm tracking-widest uppercase px-5 py-3"
           >
             Call Now

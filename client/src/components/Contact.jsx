@@ -11,8 +11,8 @@ const contactItems = [
   {
     icon: '📞',
     label: 'Mobile',
-    lines: ['+91 9906184777', '+91 9018494777', '+91 9906143777', '+91 9796624777'],
-    href: 'tel:+919906184777',
+    lines: ['+91 9018494777', '+91 9906184777', '+91 9906143777', '+91 9796624777'],
+    href: 'tel:+919018494777',
   },
   {
     icon: '✉️',
@@ -115,7 +115,7 @@ export default function Contact() {
               {/* Call CTAs */}
               <div className="space-y-3">
                 <a
-                  href="tel:+919906184777"
+                  href="tel:+919018494777"
                   className="flex items-center justify-between clip-chevron bg-gold hover:bg-gold-light text-navy font-condensed font-bold text-sm tracking-widest uppercase px-5 py-3.5 transition-colors duration-200 w-full"
                 >
                   <span>📞 Call Now</span>
