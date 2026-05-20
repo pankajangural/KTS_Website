@@ -11,7 +11,7 @@ const contactItems = [
   {
     icon: '📞',
     label: 'Mobile',
-    lines: ['+91 9018494777', '+91 9906184777', '+91 9906143777', '+91 9796624777'],
+    lines: ['+91 9018494777', '+91 9906143777', '+91 9796624777'],
     href: 'tel:+919018494777',
   },
   {
@@ -74,7 +74,7 @@ export default function Contact() {
                         <a
                           key={line}
                           href={href}
-                          className="block font-body text-white hover:text-gold transition-colors duration-200 leading-relaxed"
+                          className="block font-body text-white underline hover:text-gold transition-colors duration-200 leading-relaxed"
                         >
                           {line}
                         </a>
@@ -83,11 +83,11 @@ export default function Contact() {
                       )
                     ))}
                     {/* Second phone number special case */}
-                    {/* {label === 'Mobile' && (
-                      <a href="tel:+9906184777" className="block font-body text-white hover:text-gold transition-colors duration-200 text-sm leading-relaxed">
+                    {label === 'Mobile' && (
+                      <a href="tel:+9906184777" className="block font-body text-[16px] underline text-white hover:text-gold transition-colors duration-200 text-sm leading-relaxed">
                         +91 9906184777
                       </a>
-                    )} */}
+                    )}
                   </div>
                 </div>
               </div>

@@ -53,7 +53,7 @@ export default function Fleet() {
             <img
               src={truckImg}
               alt="KTS 32ft Close Body Truck"
-              className="w-full h-full object-cover min-h-[300px] lg:min-h-[420px]"
+              className="w-full h-full object-contain min-h-[300px] lg:min-h-[420px]"
             />
             {/* Overlay badge */}
             <div className="absolute bottom-0 left-0 right-0">
